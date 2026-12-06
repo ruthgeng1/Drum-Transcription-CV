@@ -1,0 +1,92 @@
+[
+ {
+  "instrument": "snare",
+  "kind": "head",
+  "ellipse": [
+   [
+    297,
+    211
+   ],
+   [
+    70,
+    38
+   ],
+   0
+  ]
+ },
+ {
+  "instrument": "mid_tom",
+  "kind": "head",
+  "ellipse": [
+   [
+    345,
+    265
+   ],
+   [
+    112,
+    50
+   ],
+   0
+  ]
+ },
+ {
+  "instrument": "low_tom",
+  "kind": "head",
+  "ellipse": [
+   [
+    466,
+    268
+   ],
+   [
+    130,
+    62
+   ],
+   0
+  ]
+ },
+ {
+  "instrument": "hihat",
+  "kind": "cymbal",
+  "ellipse": [
+   [
+    182,
+    176
+   ],
+   [
+    226,
+    86
+   ],
+   8
+  ]
+ },
+ {
+  "instrument": "ride",
+  "kind": "cymbal",
+  "ellipse": [
+   [
+    128,
+    198
+   ],
+   [
+    140,
+    58
+   ],
+   5
+  ]
+ },
+ {
+  "instrument": "crash",
+  "kind": "cymbal",
+  "ellipse": [
+   [
+    513,
+    242
+   ],
+   [
+    198,
+    52
+   ],
+   -4
+  ]
+ }
+]
